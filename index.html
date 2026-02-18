@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Qué color prefieres?</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #111, #444);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .contenedor {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 40px;
+            background: linear-gradient(90deg, gold, silver);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .opciones {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+        }
+
+        .opcion {
+            width: 200px;
+            height: 200px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .opcion:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 20px rgba(255,255,255,0.4);
+        }
+
+        .plateado {
+            background: linear-gradient(135deg, #e0e0e0, #9a9a9a);
+        }
+
+        .dorado {
+            background: linear-gradient(135deg, #ffd700, #b8860b);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>¿Qué color prefieres?</h1>
+
+        <div class="opciones">
+            <div class="opcion plateado" onclick="enviar('Plateado')"></div>
+            <div class="opcion dorado" onclick="enviar('Dorado')"></div>
+        </div>
+    </div>
+
+    <script>
+        function enviar(color) {
+            window.location.href =
+            "mailto:catrielespinoza60@gmail.com?subject=Elección de color&body=La persona eligió el color: " + color;
+        }
+    </script>
+</body>
+</html>
